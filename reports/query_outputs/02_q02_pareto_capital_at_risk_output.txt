@@ -1,0 +1,23 @@
+        segment        | loans | default_rate_pct | pct_of_loans | pct_of_capital_at_risk | cumulative_pct_capital_at_risk 
+-----------------------+-------+------------------+--------------+------------------------+--------------------------------
+ Unknown               | 96391 |             6.51 |        31.35 |                  25.40 |                          25.40
+ Laborers              | 55186 |            10.58 |        17.95 |                  22.47 |                          47.86
+ Sales staff           | 32102 |             9.63 |        10.44 |                  12.09 |                          59.95
+ Drivers               | 18603 |            11.33 |         6.05 |                   8.56 |                          68.51
+ Core staff            | 27570 |             6.30 |         8.97 |                   7.30 |                          75.81
+ Managers              | 21371 |             6.21 |         6.95 |                   6.75 |                          82.56
+ High skill tech staff | 11380 |             6.16 |         3.70 |                   3.02 |                          85.58
+ Security staff        |  6721 |            10.74 |         2.19 |                   2.71 |                          88.29
+ Accountants           |  9813 |             4.83 |         3.19 |                   2.27 |                          90.56
+ Medicine staff        |  8537 |             6.70 |         2.78 |                   2.26 |                          92.83
+ Cooking staff         |  5946 |            10.44 |         1.93 |                   2.25 |                          95.08
+ Cleaning staff        |  4653 |             9.61 |         1.51 |                   1.54 |                          96.61
+ Low-skill Laborers    |  2093 |            17.15 |         0.68 |                   1.13 |                          97.74
+ Private service staff |  2652 |             6.60 |         0.86 |                   0.77 |                          98.51
+ Waiters/barmen staff  |  1348 |            11.28 |         0.44 |                   0.52 |                          99.03
+ Secretaries           |  1305 |             7.05 |         0.42 |                   0.39 |                          99.42
+ Realty agents         |   751 |             7.86 |         0.24 |                   0.26 |                          99.68
+ HR staff              |   563 |             6.39 |         0.18 |                   0.17 |                          99.85
+ IT staff              |   526 |             6.46 |         0.17 |                   0.15 |                         100.00
+(19 rows)
+

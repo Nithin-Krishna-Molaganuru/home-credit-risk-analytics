@@ -1,0 +1,22 @@
+       check_name        |     actual      |    expected     | result 
+-------------------------+-----------------+-----------------+--------
+ fact_row_count          | 307511          | 307511          | PASS
+ credit_exposure         | 184207084195.50 | 184207084195.50 | PASS
+ capital_at_risk         | 13846851949.50  | 13846851949.50  | PASS
+ defaults                | 24825           | 24825           | PASS
+ flags_hit_2_matches_q06 | 9070            | 9070            | PASS
+ flags_hit_3_matches_q06 | 107             | 107             | PASS
+ orphan_contract_type    | 0               | 0               | PASS
+ orphan_income_tier      | 0               | 0               | PASS
+ orphan_age_band         | 0               | 0               | PASS
+ orphan_tenure_band      | 0               | 0               | PASS
+ orphan_occupation       | 0               | 0               | PASS
+ orphan_income_type      | 0               | 0               | PASS
+ orphan_education        | 0               | 0               | PASS
+(13 rows)
+
+ total_loans | total_credit_exposure | default_rate_pct | capital_at_risk | avg_loan_amount 
+-------------+-----------------------+------------------+-----------------+-----------------
+      307511 |       184207084195.50 |             8.07 |  13846851949.50 |       599026.00
+(1 row)
+

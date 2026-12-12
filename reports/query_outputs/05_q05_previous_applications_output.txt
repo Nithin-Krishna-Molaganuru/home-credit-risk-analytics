@@ -1,0 +1,17 @@
+      dimension      |         segment          | loans  | defaults | default_rate_pct | risk_index | dimension_total 
+---------------------+--------------------------+--------+----------+------------------+------------+-----------------
+ Prior approvals     | 0 approved               |    992 |       86 |             8.67 |       1.07 |          307511
+ Prior approvals     | 1-2 approved             | 144028 |    13080 |             9.08 |       1.12 |          307511
+ Prior approvals     | 3+ approved              | 146037 |    10679 |             7.31 |       0.91 |          307511
+ Prior approvals     | No previous applications |  16454 |      980 |             5.96 |       0.74 |          307511
+ Prior cancellations | 0 canceled               | 180331 |    14267 |             7.91 |       0.98 |          307511
+ Prior cancellations | 1 canceled               |  50013 |     4077 |             8.15 |       1.01 |          307511
+ Prior cancellations | 2+ canceled              |  60713 |     5501 |             9.06 |       1.12 |          307511
+ Prior cancellations | No previous applications |  16454 |      980 |             5.96 |       0.74 |          307511
+ Prior refusals      | 0 refused                | 190763 |    13493 |             7.07 |       0.88 |          307511
+ Prior refusals      | 1 refused                |  46534 |     4111 |             8.83 |       1.09 |          307511
+ Prior refusals      | 2 refused                |  22739 |     2328 |            10.24 |       1.27 |          307511
+ Prior refusals      | 3+ refused               |  31021 |     3913 |            12.61 |       1.56 |          307511
+ Prior refusals      | No previous applications |  16454 |      980 |             5.96 |       0.74 |          307511
+(13 rows)
+

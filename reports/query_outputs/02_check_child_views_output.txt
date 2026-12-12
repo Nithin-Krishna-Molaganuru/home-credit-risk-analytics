@@ -1,0 +1,14 @@
+      view_name       | borrowers | distinct_borrowers | source_rows | result 
+----------------------+-----------+--------------------+-------------+--------
+ previous_application |    291057 |             291057 |     1413701 | PASS
+ bureau               |    263491 |             263491 |     1465325 | PASS
+ credit_card          |     86905 |              86905 |     3227965 | PASS
+ pos_cash             |    289444 |             289444 |     8543375 | PASS
+ installments         |    291643 |             291643 |    11591592 | PASS
+(5 rows)
+
+ borrowers | distinct_borrowers | not_in_bureau 
+-----------+--------------------+---------------
+     92231 |              92231 |             0
+(1 row)
+

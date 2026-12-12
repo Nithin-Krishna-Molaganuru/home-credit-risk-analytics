@@ -1,0 +1,15 @@
+     check_name     |     actual      |    expected     | result 
+--------------------+-----------------+-----------------+--------
+ row_count          | 307511          | 307511          | PASS
+ distinct_loans     | 307511          | 307511          | PASS
+ has_cc             | 86905           | 86905           | PASS
+ has_bureau_balance | 92231           | 92231           | PASS
+ has_bureau         | 263491          | 263491          | PASS
+ capital_at_risk    | 13846851949.50  | 13846851949.50  | PASS
+ defaults           | 24825           | 24825           | PASS
+ has_prev           | 291057          | 291057          | PASS
+ credit_exposure    | 184207084195.50 | 184207084195.50 | PASS
+ has_installments   | 291643          | 291643          | PASS
+ has_pos            | 289444          | 289444          | PASS
+(11 rows)
+

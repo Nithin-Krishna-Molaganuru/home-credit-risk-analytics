@@ -1,0 +1,15 @@
+# Raw Kaggle CSVs (2.6+ GB). Download separately, see README "How to run"
+data/
+
+# PostgreSQL password files (psql credentials must never be committed)
+.pgpass
+pgpass.conf
+*.pgpass
+
+# Local logs (e.g. psql -L)
+*.log
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

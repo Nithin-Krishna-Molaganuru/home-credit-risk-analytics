@@ -1,0 +1,22 @@
+       dimension       |      segment       | loans  | defaults | default_rate_pct | risk_index | dimension_total 
+-----------------------+--------------------+--------+----------+------------------+------------+-----------------
+ Active bureau loans   | 0 active           |  46341 |     2621 |             5.66 |       0.70 |          307511
+ Active bureau loans   | 1-2 active         | 132486 |     9606 |             7.25 |       0.90 |          307511
+ Active bureau loans   | 3+ active          |  84664 |     8141 |             9.62 |       1.19 |          307511
+ Active bureau loans   | No bureau history  |  44020 |     4457 |            10.12 |       1.25 |          307511
+ Bureau debt ratio     | 0 (no debt)        |  77468 |     4370 |             5.64 |       0.70 |          307511
+ Bureau debt ratio     | 50-100%            |  60611 |     6928 |            11.43 |       1.42 |          307511
+ Bureau debt ratio     | No bureau / n.a.   |  45103 |     4546 |            10.08 |       1.25 |          307511
+ Bureau debt ratio     | Over 100%          |   1582 |      294 |            18.58 |       2.30 |          307511
+ Bureau debt ratio     | Up to 50%          | 122747 |     8687 |             7.08 |       0.88 |          307511
+ Bureau debt vs income | 0.5-1x income      |  20656 |     1557 |             7.54 |       0.93 |          307511
+ Bureau debt vs income | 1x+ income         | 137994 |    12306 |             8.92 |       1.10 |          307511
+ Bureau debt vs income | No bureau history  |  44020 |     4457 |            10.12 |       1.25 |          307511
+ Bureau debt vs income | Under 0.5x income  | 104841 |     6505 |             6.20 |       0.77 |          307511
+ Bureau history        | Has bureau history | 263491 |    20368 |             7.73 |       0.96 |          307511
+ Bureau history        | No bureau history  |  44020 |     4457 |            10.12 |       1.25 |          307511
+ Bureau overdue record | No bureau history  |  44020 |     4457 |            10.12 |       1.25 |          307511
+ Bureau overdue record | No overdue record  | 259897 |    19801 |             7.62 |       0.94 |          307511
+ Bureau overdue record | Overdue record     |   3594 |      567 |            15.78 |       1.95 |          307511
+(18 rows)
+

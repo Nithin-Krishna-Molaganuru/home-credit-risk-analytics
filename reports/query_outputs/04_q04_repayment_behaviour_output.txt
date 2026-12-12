@@ -1,0 +1,19 @@
+       dimension       |           segment            | loans  | defaults | default_rate_pct | risk_index | dimension_total 
+-----------------------+------------------------------+--------+----------+------------------+------------+-----------------
+ Any late installment  | Has late installment (DPD>0) | 154999 |    14583 |             9.41 |       1.17 |          307511
+ Any late installment  | Never late                   | 136644 |     9293 |             6.80 |       0.84 |          307511
+ Any late installment  | No installment history       |  15868 |      949 |             5.98 |       0.74 |          307511
+ Late installment rate | 0%                           | 136644 |     9293 |             6.80 |       0.84 |          307511
+ Late installment rate | 10-25%                       |  52251 |     5189 |             9.93 |       1.23 |          307511
+ Late installment rate | No installment history       |  15868 |      949 |             5.98 |       0.74 |          307511
+ Late installment rate | Over 25%                     |  25609 |     3251 |            12.69 |       1.57 |          307511
+ Late installment rate | Up to 10%                    |  77139 |     6143 |             7.96 |       0.99 |          307511
+ Max days past due     | 0 days                       | 136644 |     9293 |             6.80 |       0.84 |          307511
+ Max days past due     | 1-30 days                    | 136060 |    12559 |             9.23 |       1.14 |          307511
+ Max days past due     | 31+ days                     |  18939 |     2024 |            10.69 |       1.32 |          307511
+ Max days past due     | No installment history       |  15868 |      949 |             5.98 |       0.74 |          307511
+ Underpayment          | Always paid in full          | 166497 |    11827 |             7.10 |       0.88 |          307511
+ Underpayment          | Has underpaid installment    | 125146 |    12049 |             9.63 |       1.19 |          307511
+ Underpayment          | No installment history       |  15868 |      949 |             5.98 |       0.74 |          307511
+(15 rows)
+

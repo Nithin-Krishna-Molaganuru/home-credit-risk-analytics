@@ -1,0 +1,26 @@
+     check_name     |     actual      |    expected     | result 
+--------------------+-----------------+-----------------+--------
+ row_count          | 307511          | 307511          | PASS
+ income_outliers    | 3               | 3               | PASS
+ null_days_employed | 55374           | 55374           | PASS
+ credit_total       | 184207084195.50 | 184207084195.50 | PASS
+ null_gender        | 4               | 4               | PASS
+(5 rows)
+
+       income_tier       | loans  | default_rate_pct 
+-------------------------+--------+------------------
+ 1. Low (<100k)          |  63698 |             8.20
+ 2. Lower-mid (100-150k) |  91591 |             8.62
+ 3. Upper-mid (150-250k) | 112444 |             8.15
+ 4. High (250k+)         |  39778 |             6.40
+(4 rows)
+
+  age_band   | loans | default_rate_pct 
+-------------+-------+------------------
+ 1. Under 30 | 45186 |            11.44
+ 2. 30-39    | 82331 |             9.59
+ 3. 40-49    | 76599 |             7.64
+ 4. 50-59    | 68094 |             6.12
+ 5. 60+      | 35301 |             4.92
+(5 rows)
+
